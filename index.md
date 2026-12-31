@@ -13,7 +13,7 @@ title: Aiden Wu | Research Portfolio
 
 ## EIC/ePIC Software Contributions
 
-**Digitization upgrades and reconstruction generalization for single-ended calorimeters** - 4/6 merged.  
+**Digitization upgrades and reconstruction generalization for single-ended calorimeters** - 5/6 merged.  
 Development in the official `eic/EICrecon` repository.
 
 <https://github.com/eic/EICrecon/stack/3107>  
@@ -132,17 +132,23 @@ Contribution: <https://indico.bnl.gov/event/33760/contributions/128665/attachmen
 
 ## Research Code
 
-### HCAL Optimizer
+### LFHCal test beam FHI reconstruction
 
-HCAL geometry optimization with DD4hep/DDsim and a LightGBM surrogate model.
+First-hard-interaction identification and reconstruction using neural networks.
 
-<https://github.com/aidenwu23/hcal_optimizer>
+<https://github.com/aidenwu23/lfhcal-testbeam-fhi>
 
 ### Rate Analysis for the Forward HCals
 
 Analysis software for LFHCal and forward-Insert occupancy, background composition, channel/chip rates, and readout-rate studies.
 
 <https://github.com/aidenwu23/fhcal-rates>
+
+### HCAL Optimizer
+
+HCAL geometry optimization with DD4hep/DDsim and a LightGBM surrogate model.
+
+<https://github.com/aidenwu23/hcal_optimizer>
 
 ### Centauro
 
